@@ -79,3 +79,55 @@ nav ul li a{
     max-width: 100%;
 
 }
+
+/* about section */
+.about_parent{
+    background-color: #FFF8F3;
+    align-items: center;
+    margin: 70px auto;
+    text-align: center;
+    padding: 60px;
+
+}
+.about_description p{
+    padding: 20px;
+}
+.about_box_parent{
+    display: flex;
+    justify-content: space-between;
+    margin: 20px;
+}
+.child_box{
+    background-color: #fff;
+    border-radius: 12px;
+    padding: 12px;
+}
+
+/*what_i_do_parent*/
+
+.what_i_do_parent{
+    margin: 60px;
+    text-align: center;
+}
+.what-i-do-card{
+    background: #fff;
+    height: 250px;
+    width: 200px;
+    text-align: left;
+    border-radius: 20px;
+    box-shadow: 0 12px 35px rgba(143, 142, 142, 0.12);
+    padding: 30px;
+    margin-top: 50px;
+}
+
+.what-i-do-card h2{
+    margin-top: 12px;
+    margin-bottom: 12px;
+    font-weight: bold;
+    font-size: 19px;
+
+}
+.what-i-do-card-container{
+    display: flex;
+    justify-content: space-between;
+}
